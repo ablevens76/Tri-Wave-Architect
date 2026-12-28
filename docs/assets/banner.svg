@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Tri-Wave Architect: Multimodal Wave Physics, Chladni Eigenmodes and Interferometry Workbench">
+  <defs>
+    <linearGradient id="canvasBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#04070f"/>
+      <stop offset="50%" stop-color="#091224"/>
+      <stop offset="100%" stop-color="#050811"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="76%" cy="50%" r="32%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowAmber" cx="22%" cy="76%" r="36%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="55%" stop-color="#67e8f9"/>
+      <stop offset="100%" stop-color="#c4b5fd"/>
+    </linearGradient>
+    <linearGradient id="spectrumBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="18%" stop-color="#2563eb"/>
+      <stop offset="34%" stop-color="#06b6d4"/>
+      <stop offset="52%" stop-color="#22c55e"/>
+      <stop offset="68%" stop-color="#eab308"/>
+      <stop offset="82%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#ef4444"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="0.6" opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <!-- Background & Precision Instrument Grid -->
+  <rect width="1200" height="360" fill="url(#canvasBg)"/>
+  <rect width="1200" height="360" fill="url(#grid)"/>
+  <rect width="1200" height="360" fill="url(#glowCyan)"/>
+  <rect width="1200" height="360" fill="url(#glowAmber)"/>
+  <rect x="14" y="14" width="1172" height="332" rx="18" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Left: Interfering Wave Traces -->
+  <g opacity="0.88">
+    <path d="M 56 268 C 110 218, 164 318, 218 268 C 272 218, 326 318, 380 268 C 434 218, 488 318, 542 268 C 596 218, 650 318, 704 268"
+          fill="none" stroke="#22d3ee" stroke-width="2.2" opacity="0.8"/>
+    <path d="M 56 268 C 102 308, 148 228, 194 268 C 240 308, 286 228, 332 268 C 378 308, 424 228, 470 268 C 516 308, 562 228, 608 268 C 654 308, 680 250, 704 268"
+          fill="none" stroke="#f59e0b" stroke-width="1.8" opacity="0.7"/>
+    <path d="M 56 268 C 128 242, 200 294, 272 268 C 344 242, 416 294, 488 268 C 560 242, 632 294, 704 268"
+          fill="none" stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="6 5" opacity="0.75"/>
+  </g>
+
+  <!-- Left: Optical Spectrum Reference Strip -->
+  <rect x="56" y="302" width="440" height="8" rx="4" fill="url(#spectrumBar)" opacity="0.9"/>
+  <text x="56" y="324" fill="#64748b" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11">380 nm (789 THz)</text>
+  <text x="242" y="324" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11">2^-40 octave fold</text>
+  <text x="415" y="324" fill="#64748b" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11">750 nm (400 THz)</text>
+
+  <!-- Right: Chladni Square Plate Nodal Motif (2, 3) & (1, 3) Geometry -->
+  <g transform="translate(866, 56)">
+    <rect x="0" y="0" width="248" height="248" rx="14" fill="#070d1a" stroke="#334155" stroke-width="1.6"/>
+    <!-- Subtle inner contour rings -->
+    <rect x="18" y="18" width="212" height="212" rx="6" fill="none" stroke="#1e293b" stroke-width="1"/>
+    <!-- Symmetric Chladni-inspired nodal paths -->
+    <line x1="18" y1="18" x2="230" y2="230" stroke="#22d3ee" stroke-width="2" opacity="0.78"/>
+    <line x1="230" y1="18" x2="18" y2="230" stroke="#a78bfa" stroke-width="1.5" opacity="0.52"/>
+    <path d="M 124 18 C 124 88, 160 124, 230 124 C 160 124, 124 160, 124 230 C 124 160, 88 124, 18 124 C 88 124, 124 88, 124 18 Z"
+          fill="none" stroke="#22d3ee" stroke-width="2.2" opacity="0.92"/>
+    <circle cx="124" cy="124" r="68" fill="none" stroke="#f59e0b" stroke-width="1.4" stroke-dasharray="4 4" opacity="0.65"/>
+    <circle cx="124" cy="124" r="32" fill="none" stroke="#34d399" stroke-width="1.5" opacity="0.8"/>
+    <circle cx="124" cy="124" r="4.5" fill="#34d399"/>
+    <text x="12" y="268" fill="#64748b" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11">cos(n*pi*x)cos(m*pi*y) +/- cos(m*pi*x)cos(n*pi*y) = 0</text>
+  </g>
+
+  <!-- Title & Metadata -->
+  <g transform="translate(56, 68)">
+    <rect x="0" y="0" width="232" height="26" rx="13" fill="#0f172a" stroke="#1e3a5f" stroke-width="1"/>
+    <circle cx="16" cy="13" r="4" fill="#34d399"/>
+    <text x="28" y="17" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11" font-weight="600" letter-spacing="0.8">100% OFFLINE • ZERO API KEYS</text>
+
+    <text x="0" y="88" fill="url(#titleGrad)" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="56" font-weight="800" letter-spacing="-1.4">
+      Tri-Wave Architect
+    </text>
+    <text x="0" y="122" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="20" font-weight="400">
+      Chladni Eigenmodes • Optical-Acoustic Octave Folding • FFT Interferometry
+    </text>
+    <text x="0" y="150" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12.5">
+      Radix-2 Cooley-Tukey FFT • Marching Squares SVG • 16-bit PCM WAV • Balanced Ternary Logic
+    </text>
+  </g>
+
+  <!-- Credit Stamp -->
+  <text x="1144" y="330" text-anchor="end" fill="#475569" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10.5">ablevens76 / Tri-Wave-Architect v2.0</text>
+</svg>
